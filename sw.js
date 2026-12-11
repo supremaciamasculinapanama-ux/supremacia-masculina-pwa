@@ -1,9 +1,9 @@
-const CACHE_NAME = 'supremacia-masculina-v3';
+const CACHE_NAME = 'supremacia-masculina-v4';
 const URLS_TO_CACHE = [
   '/supremacia-masculina-pwa/',
   '/supremacia-masculina-pwa/index.html',
   '/supremacia-masculina-pwa/manifest.json',
-  '/supremacia-masculina-pwa/icono-512.png',
+  '/supremacia-masculina-pwa/icono-negro.png',
 ];
 
 self.addEventListener('install', (event) => {
