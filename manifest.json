@@ -10,8 +10,8 @@
   "icons": [
     {
       "src": "/supremacia-masculina-pwa/icono-negro.jpg",
-      "sizes": "512x512",
+      "sizes": "sizes": "1024x1024",
       "type": "image/jpeg",
-    "purpose": "any maskable"
+    "purpose": "purpose": "any"
       ]
 }
