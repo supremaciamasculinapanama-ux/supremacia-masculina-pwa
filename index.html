@@ -7,6 +7,7 @@
   <title>SUPREMACÍA MASCULINA — Centro de Control y Registro</title>
   <link rel="icon" type="image/jpeg" href="icono-negro.jpg">
 <link rel="apple-touch-icon" href="icono-negro.jpg">
+  <link rel="manifest" href="/supremacia-masculina-pwa/manifest.json">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -3848,5 +3849,12 @@ const sWrap = document.getElementById('suppList');
       renderMedidas();
     })();
   </script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/supremacia-masculina-pwa/sw.js');
+    });
+  }
+</script>
 </body>
 </html>
