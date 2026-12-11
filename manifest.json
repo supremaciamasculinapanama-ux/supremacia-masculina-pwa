@@ -1,7 +1,7 @@
 {
   "name": "Supremacía Masculina",
   "short_name": "Supremacía",
-  "description": "Centro de Control y Registro — Mentoría 90 Días",
+  "description": "Centro de Control y Registro - Mentoría 90 Días",
   "start_url": "/supremacia-masculina-pwa/",
   "scope": "/supremacia-masculina-pwa/",
   "display": "standalone",
@@ -9,9 +9,10 @@
   "theme_color": "#000000",
   "icons": [
     {
-      "src": "/supremacia-masculina-pwa/icono-negro.jpg",
-      "sizes": "1024x1024",
-      "type": "image/jpeg",
-    "purpose": "any"
-      ]
+      "src": "/supremacia-masculina-pwa/icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
